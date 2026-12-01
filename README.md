@@ -1,7 +1,5 @@
 # Backend Engineering
 
-Java와 Spring 기반 기술 예제, API 연동 프로젝트를 주제별로 정리했습니다.
-
 ## Skills
 
 | 분야 | 기술 |
@@ -23,8 +21,8 @@ Java와 Spring 기반 기술 예제, API 연동 프로젝트를 주제별로 정
 
 ## Projects
 
-기술 예제 저장소에는 프로젝트 구조, 실행 방법, 테스트 API를 정리했습니다.
-전체 내용을 화면과 API 예시로 살펴보려면 [백엔드 포트폴리오](https://github.com/ParkWoong/backend-portfolio)를 참고할 수 있습니다.
+기술 예제 저장소에는 프로젝트 구조, 실행 방법, 테스트 API 정리
+[백엔드 포트폴리오](https://github.com/ParkWoong/backend-portfolio)
 
 ### DB·캐시
 
